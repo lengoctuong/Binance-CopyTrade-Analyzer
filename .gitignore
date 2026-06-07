@@ -1,6 +1,4 @@
 node_modules/
-data/*.json
-reports/*.md
 scratch/
 debug_*.png
 scratch_*.png
