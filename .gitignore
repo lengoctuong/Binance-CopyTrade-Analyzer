@@ -1,0 +1,9 @@
+node_modules/
+data/*.json
+reports/*.md
+scratch/
+debug_*.png
+scratch_*.png
+*.log
+.DS_Store
+.env

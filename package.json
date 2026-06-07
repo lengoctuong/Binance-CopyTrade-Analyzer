@@ -1,0 +1,11 @@
+{
+  "name": "binance-copytrade-analyzer",
+  "version": "1.0.0",
+  "description": "Binance Copy Trading quantitative analytics tool",
+  "main": "crawl.js",
+  "dependencies": {
+    "playwright": "^1.40.0"
+  },
+  "author": "",
+  "license": "ISC"
+}
